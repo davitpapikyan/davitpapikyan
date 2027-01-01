@@ -8,7 +8,7 @@ I specialize in taking machine learning projects from research and experimentati
 - 👁️ Experience in computer vision, including object detection, visual tracking, and edge deployment
 - 🧠 Research experience in diffusion models and adversarial machine learning
 - 🎓 MSc in Mathematics in Data Science from the **Technical University of Munich**
-- 👨‍🏫 Former Python lecturer and MLOps teaching associate
+- 👨‍🏫 Former Python lecturer as YSU
 
 ## Technologies
 
